@@ -5,6 +5,33 @@
 
 ## Contents
 
+- [C](#c)
+- [C++](#c++)
+- [Go](#go)
+- [Objective-C](#objective-c)
+- [Rust](#rust)
+
+## C 
+
+- [jart/cosmopolitan](https://github.com/jart/cosmopolitan) - build-once run-anywhere c library
+- [abcminiuser/lufa](https://github.com/abcminiuser/lufa) - LUFA - the Lightweight USB Framework for AVRs.
+
+## C++ 
+
+- [OpenEmu-Silicon/OpenEmu-Silicon](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon) - Native ARM64 port of OpenEmu for Apple Silicon MacBooks
+
+## Go 
+
+- [openfga/openfga](https://github.com/openfga/openfga) - A high-performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.
+- [openface-ai/openface](https://github.com/openface-ai/openface) - 
+
+## Objective-C 
+
+- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
+
+## Rust 
+
+- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 
 
 ## License
