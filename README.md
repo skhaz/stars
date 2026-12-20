@@ -8,11 +8,13 @@
 - [C](#c)
 - [C++](#c++)
 - [Go](#go)
+- [Nim](#nim)
 - [Objective-C](#objective-c)
 - [Rust](#rust)
 
 ## C 
 
+- [PureDarwin/PureDarwin](https://github.com/PureDarwin/PureDarwin) - Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 - [jart/cosmopolitan](https://github.com/jart/cosmopolitan) - build-once run-anywhere c library
 - [abcminiuser/lufa](https://github.com/abcminiuser/lufa) - LUFA - the Lightweight USB Framework for AVRs.
 
@@ -24,6 +26,10 @@
 
 - [openfga/openfga](https://github.com/openfga/openfga) - A high-performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.
 - [openface-ai/openface](https://github.com/openface-ai/openface) - 
+
+## Nim 
+
+- [inim-repl/INim](https://github.com/inim-repl/INim) - Interactive Nim shell / REPL / Playground
 
 ## Objective-C 
 
