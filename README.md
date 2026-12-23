@@ -9,7 +9,6 @@
 - [C++](#c++)
 - [Go](#go)
 - [Nim](#nim)
-- [Objective-C](#objective-c)
 - [Rust](#rust)
 
 ## C 
@@ -17,6 +16,7 @@
 - [PureDarwin/PureDarwin](https://github.com/PureDarwin/PureDarwin) - Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 - [jart/cosmopolitan](https://github.com/jart/cosmopolitan) - build-once run-anywhere c library
 - [abcminiuser/lufa](https://github.com/abcminiuser/lufa) - LUFA - the Lightweight USB Framework for AVRs.
+- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
 
 ## C++ 
 
@@ -31,12 +31,9 @@
 
 - [inim-repl/INim](https://github.com/inim-repl/INim) - Interactive Nim shell / REPL / Playground
 
-## Objective-C 
-
-- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
-
 ## Rust 
 
+- [librasteve/omasheet](https://github.com/librasteve/omasheet) - What Markdown is to words, Omasheet is to numbers. Omarchy first. Pure Rust.
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 
 
