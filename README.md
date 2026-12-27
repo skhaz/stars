@@ -10,6 +10,7 @@
 - [Go](#go)
 - [Nim](#nim)
 - [Objective-C](#objective-c)
+- [Python](#python)
 - [Rust](#rust)
 
 ## C 
@@ -34,6 +35,10 @@
 ## Objective-C 
 
 - [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
+
+## Python 
+
+- [CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1) - Superintelligence 1: 72.9M SOTA frontier reasoning language model
 
 ## Rust 
 
