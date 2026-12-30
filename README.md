@@ -38,6 +38,7 @@
 
 ## Python 
 
+- [simeronAI/marlin](https://github.com/simeronAI/marlin) - Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)
 - [CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1) - Superintelligence 1: 72.9M SOTA frontier reasoning language model
 
 ## Rust 
